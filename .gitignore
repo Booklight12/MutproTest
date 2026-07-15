@@ -1,0 +1,13 @@
+# Rust build output
+rustt/target/
+rustt/target-*/
+
+# Zig build output and compiler caches
+zigt/.zig-cache*/
+zigt/zig-out*/
+
+# Benchmark toolchain cache
+.bench-cache/
+
+# Windows debugging artifacts
+*.pdb

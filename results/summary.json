@@ -1,0 +1,186 @@
+﻿{
+    "Build":  [
+                  {
+                      "Language":  "Rust",
+                      "Kind":  "project-clean",
+                      "Stats":  {
+                                    "Count":  5,
+                                    "MedianMs":  459.12510000000003,
+                                    "P95Ms":  468.77410000000003,
+                                    "P99Ms":  468.77410000000003,
+                                    "MinMs":  453.6261,
+                                    "MaxMs":  468.77410000000003
+                                }
+                  },
+                  {
+                      "Language":  "Zig",
+                      "Kind":  "project-clean",
+                      "Stats":  {
+                                    "Count":  5,
+                                    "MedianMs":  12811.522500000001,
+                                    "P95Ms":  12981.2392,
+                                    "P99Ms":  12981.2392,
+                                    "MinMs":  12643.5022,
+                                    "MaxMs":  12981.2392
+                                }
+                  },
+                  {
+                      "Language":  "Rust",
+                      "Kind":  "no-change",
+                      "Stats":  {
+                                    "Count":  10,
+                                    "MedianMs":  71.444200000000009,
+                                    "P95Ms":  84.0828,
+                                    "P99Ms":  84.0828,
+                                    "MinMs":  67.96220000000001,
+                                    "MaxMs":  84.0828
+                                }
+                  },
+                  {
+                      "Language":  "Zig",
+                      "Kind":  "no-change",
+                      "Stats":  {
+                                    "Count":  10,
+                                    "MedianMs":  145.09390000000002,
+                                    "P95Ms":  169.47990000000001,
+                                    "P99Ms":  169.47990000000001,
+                                    "MinMs":  137.8436,
+                                    "MaxMs":  169.47990000000001
+                                }
+                  }
+              ],
+    "Runtime":  [
+                    {
+                        "Language":  "Rust",
+                        "Mode":  "compute",
+                        "Stats":  {
+                                      "Count":  7,
+                                      "MedianMs":  1460.4124000000002,
+                                      "P95Ms":  1484.3958,
+                                      "P99Ms":  1484.3958,
+                                      "MinMs":  1437.1971,
+                                      "MaxMs":  1484.3958
+                                  },
+                        "MedianPeakWorkingSetMiB":  3.63671875,
+                        "MedianPeakPrivateMiB":  0.5859375
+                    },
+                    {
+                        "Language":  "Zig",
+                        "Mode":  "compute",
+                        "Stats":  {
+                                      "Count":  7,
+                                      "MedianMs":  1323.9315000000001,
+                                      "P95Ms":  1353.7719,
+                                      "P99Ms":  1353.7719,
+                                      "MinMs":  1306.3346000000001,
+                                      "MaxMs":  1353.7719
+                                  },
+                        "MedianPeakWorkingSetMiB":  3.3203125,
+                        "MedianPeakPrivateMiB":  3.09765625
+                    },
+                    {
+                        "Language":  "Rust",
+                        "Mode":  "memory",
+                        "Stats":  {
+                                      "Count":  7,
+                                      "MedianMs":  930.6625,
+                                      "P95Ms":  961.18000000000006,
+                                      "P99Ms":  961.18000000000006,
+                                      "MinMs":  885.12060000000008,
+                                      "MaxMs":  961.18000000000006
+                                  },
+                        "MedianPeakWorkingSetMiB":  125.70703125,
+                        "MedianPeakPrivateMiB":  122.90234375
+                    },
+                    {
+                        "Language":  "Zig",
+                        "Mode":  "memory",
+                        "Stats":  {
+                                      "Count":  7,
+                                      "MedianMs":  897.6239,
+                                      "P95Ms":  934.4759,
+                                      "P99Ms":  934.4759,
+                                      "MinMs":  870.4206,
+                                      "MaxMs":  934.4759
+                                  },
+                        "MedianPeakWorkingSetMiB":  125.4453125,
+                        "MedianPeakPrivateMiB":  186.56640625
+                    },
+                    {
+                        "Language":  "Rust",
+                        "Mode":  "startup",
+                        "Stats":  {
+                                      "Count":  50,
+                                      "MedianMs":  18.0788,
+                                      "P95Ms":  19.456400000000002,
+                                      "P99Ms":  27.7425,
+                                      "MinMs":  15.9884,
+                                      "MaxMs":  27.7425
+                                  },
+                        "MedianPeakWorkingSetMiB":  0,
+                        "MedianPeakPrivateMiB":  0
+                    },
+                    {
+                        "Language":  "Zig",
+                        "Mode":  "startup",
+                        "Stats":  {
+                                      "Count":  50,
+                                      "MedianMs":  16.6092,
+                                      "P95Ms":  18.318,
+                                      "P99Ms":  22.0226,
+                                      "MinMs":  15.1402,
+                                      "MaxMs":  22.0226
+                                  },
+                        "MedianPeakWorkingSetMiB":  0,
+                        "MedianPeakPrivateMiB":  0
+                    }
+                ],
+    "Stability":  [
+                      {
+                          "Language":  "Rust",
+                          "Mode":  "stability",
+                          "Trial":  1,
+                          "WallMs":  20787.4674,
+                          "CpuMs":  20468.75,
+                          "PeakWorkingSetMiB":  125.7109375,
+                          "PeakPrivateMiB":  122.90234375,
+                          "ExitCode":  0,
+                          "Checksum":  "7224836514333468432",
+                          "PrivateMiBPerSecond":  -0.21192289363012598,
+                          "SampleCount":  667
+                      },
+                      {
+                          "Language":  "Zig",
+                          "Mode":  "stability",
+                          "Trial":  1,
+                          "WallMs":  19510.014300000003,
+                          "CpuMs":  19265.625,
+                          "PeakWorkingSetMiB":  125.45703125,
+                          "PeakPrivateMiB":  186.56640625,
+                          "ExitCode":  0,
+                          "Checksum":  "7224836514333468432",
+                          "PrivateMiBPerSecond":  0,
+                          "SampleCount":  627
+                      }
+                  ],
+    "Artifacts":  [
+                      {
+                          "Language":  "Rust",
+                          "BinaryBytes":  140288,
+                          "ProjectBuildBytes":  2863389
+                      },
+                      {
+                          "Language":  "Zig",
+                          "BinaryBytes":  877056,
+                          "ProjectBuildBytes":  26104388
+                      }
+                  ],
+    "ChecksumValidation":  "passed",
+    "Parameters":  {
+                       "ComputeIterations":  1000000000,
+                       "MemoryElements":  16000000,
+                       "MemoryPasses":  100,
+                       "StabilityPasses":  2500,
+                       "SampleIntervalMs":  10
+                   }
+}

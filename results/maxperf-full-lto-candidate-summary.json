@@ -1,0 +1,142 @@
+﻿{
+    "Label":  "local native max-perf; compile time recorded but excluded from runtime ranking",
+    "Build":  [
+                  {
+                      "Language":  "Rust",
+                      "WallMs":  1882.8093000000001,
+                      "BinaryBytes":  124416,
+                      "Configuration":  "opt-level=3; fat LTO; codegen-units=1; panic=abort; target-cpu=native"
+                  },
+                  {
+                      "Language":  "Zig",
+                      "WallMs":  8419.474,
+                      "BinaryBytes":  577024,
+                      "Configuration":  "ReleaseFast; full LTO; native target/CPU; single-threaded; stripped; frame pointer and error tracing disabled"
+                  }
+              ],
+    "Runtime":  [
+                    {
+                        "Language":  "Rust",
+                        "Mode":  "compute",
+                        "Stats":  {
+                                      "Count":  7,
+                                      "MedianMs":  1336.0459,
+                                      "P95Ms":  1357.7832,
+                                      "P99Ms":  1357.7832,
+                                      "MinMs":  1324.5990000000002,
+                                      "MaxMs":  1357.7832
+                                  },
+                        "MedianPeakWorkingSetMiB":  3.62109375,
+                        "MedianPeakPrivateMiB":  0.5859375
+                    },
+                    {
+                        "Language":  "Zig",
+                        "Mode":  "compute",
+                        "Stats":  {
+                                      "Count":  7,
+                                      "MedianMs":  1507.405,
+                                      "P95Ms":  1535.5317,
+                                      "P99Ms":  1535.5317,
+                                      "MinMs":  1480.1362000000001,
+                                      "MaxMs":  1535.5317
+                                  },
+                        "MedianPeakWorkingSetMiB":  3.140625,
+                        "MedianPeakPrivateMiB":  0.50390625
+                    },
+                    {
+                        "Language":  "Rust",
+                        "Mode":  "memory",
+                        "Stats":  {
+                                      "Count":  7,
+                                      "MedianMs":  588.2449,
+                                      "P95Ms":  603.71980000000008,
+                                      "P99Ms":  603.71980000000008,
+                                      "MinMs":  558.7109,
+                                      "MaxMs":  603.71980000000008
+                                  },
+                        "MedianPeakWorkingSetMiB":  125.6953125,
+                        "MedianPeakPrivateMiB":  122.90234375
+                    },
+                    {
+                        "Language":  "Zig",
+                        "Mode":  "memory",
+                        "Stats":  {
+                                      "Count":  7,
+                                      "MedianMs":  1921.1833000000001,
+                                      "P95Ms":  1928.5237000000002,
+                                      "P99Ms":  1928.5237000000002,
+                                      "MinMs":  1892.7506,
+                                      "MaxMs":  1928.5237000000002
+                                  },
+                        "MedianPeakWorkingSetMiB":  125.265625,
+                        "MedianPeakPrivateMiB":  183.97265625
+                    },
+                    {
+                        "Language":  "Rust",
+                        "Mode":  "startup",
+                        "Stats":  {
+                                      "Count":  50,
+                                      "MedianMs":  26.4862,
+                                      "P95Ms":  35.0037,
+                                      "P99Ms":  35.542,
+                                      "MinMs":  24.4618,
+                                      "MaxMs":  35.542
+                                  },
+                        "MedianPeakWorkingSetMiB":  0,
+                        "MedianPeakPrivateMiB":  0
+                    },
+                    {
+                        "Language":  "Zig",
+                        "Mode":  "startup",
+                        "Stats":  {
+                                      "Count":  50,
+                                      "MedianMs":  25.6508,
+                                      "P95Ms":  30.9494,
+                                      "P99Ms":  33.8652,
+                                      "MinMs":  23.7693,
+                                      "MaxMs":  33.8652
+                                  },
+                        "MedianPeakWorkingSetMiB":  0,
+                        "MedianPeakPrivateMiB":  0
+                    }
+                ],
+    "Stability":  [
+                      {
+                          "Language":  "Rust",
+                          "Mode":  "stability",
+                          "Trial":  1,
+                          "WallMs":  12162.263,
+                          "CpuMs":  12031.25,
+                          "PeakWorkingSetMiB":  125.69921875,
+                          "PeakPrivateMiB":  122.9140625,
+                          "ExitCode":  0,
+                          "Checksum":  "7224836514333468432",
+                          "PrivateMiBPerSecond":  0,
+                          "SampleCount":  389
+                      },
+                      {
+                          "Language":  "Zig",
+                          "Mode":  "stability",
+                          "Trial":  1,
+                          "WallMs":  49433.946200000006,
+                          "CpuMs":  49015.625,
+                          "PeakWorkingSetMiB":  125.265625,
+                          "PeakPrivateMiB":  183.98046875,
+                          "ExitCode":  0,
+                          "Checksum":  "7224836514333468432",
+                          "PrivateMiBPerSecond":  -0.055852629345166868,
+                          "SampleCount":  1590
+                      }
+                  ],
+    "ChecksumValidation":  "passed",
+    "Parameters":  {
+                       "RuntimeTrials":  7,
+                       "StartupTrials":  50,
+                       "ComputeIterations":  1000000000,
+                       "MemoryElements":  16000000,
+                       "MemoryPasses":  100,
+                       "StabilityPasses":  2500,
+                       "SampleIntervalMs":  10
+                   },
+    "Boundary":  "No PGO, hand-written assembly, nightly Rust build-std, or workload-specific source divergence."
+}

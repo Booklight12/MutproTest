@@ -1,0 +1,13 @@
+﻿{
+    "Timestamp":  "2026-07-15T16:32:28.7823330+08:00",
+    "OS":  "Microsoft Windows 11 专业版 10.0.26200 build 26200",
+    "CPU":  "AMD Ryzen 7 8845H w/ Radeon 780M Graphics",
+    "PhysicalCores":  8,
+    "LogicalProcessors":  16,
+    "MemoryMiB":  32043,
+    "PowerShell":  "5.1.26100.8875",
+    "Rustc":  "rustc 1.97.0 (2d8144b78 2026-07-07)",
+    "Cargo":  "cargo 1.97.0 (c980f4866 2026-06-30)",
+    "Zig":  "0.17.0-dev.1282+c0f9b51d8",
+    "ZigGlobalCachePolicy":  "workspace-local shared cache, warmed once and retained; excluded from project disk size"
+}
